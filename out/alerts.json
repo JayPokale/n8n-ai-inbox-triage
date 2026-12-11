@@ -1,0 +1,20 @@
+[
+  {
+    "text": "🚨 order_problem · high → orders\nFrom: Tom Barker <tbarker@mail.example>: THIRD email - where is my order??\nCustomer is chasing order HP-10377 (oak dining table), which was due on 20 November, after two unanswered emails and an unanswered phone line.\nWhy urgent: The customer is chasing for the third time and threatens a payment dispute with their bank if not answered by Friday.\nA draft reply is ready in the inbox log."
+  },
+  {
+    "text": "🚨 billing · high → accounts\nFrom: Daniel Okafor <d.okafor@mail.example>: Charged twice\nCustomer says his card was charged £349 twice for order HP-10602 on 2 December and asks for the duplicate payment to be refunded.\nWhy urgent: The customer reports a duplicate charge and requests a refund, which is a payment dispute.\nA draft reply is ready in the inbox log."
+  },
+  {
+    "text": "💼 sales_lead · normal → sales\nFrom: Maya Collins <maya@collinsinteriors.example>: Trade enquiry: 40 oak tables for hotel project\nMaya Collins of Collins Interiors requests 40 Fenwick oak side tables and 20 desks for a 60-room hotel, asks about trade pricing, and offers a call this week.\nA draft reply is ready in the inbox log."
+  },
+  {
+    "text": "🚨 order_problem · high → orders\nFrom: Rachel Green <rgreen@mail.example>: Bunk bed ladder snapped\nA customer reports that the ladder on the Skye bunk bed snapped while her son was climbing it, causing him a bruised arm, and asks what happens next.\nWhy urgent: A child was injured in a safety incident involving a bunk bed ladder.\nA draft reply is ready in the inbox log."
+  },
+  {
+    "text": "🚨 returns_refunds · high → orders\nFrom: Hartley & Lowe Solicitors <j.lowe@hartleylowe.example>: Letter before claim - Mr A. Novak\nSolicitors acting for Mr A. Novak say his £600 deposit for cancelled order HP-10094 has not been refunded and threaten a County Court claim.\nWhy urgent: Solicitors have sent a letter before claim threatening County Court proceedings unless payment is made within 14 days.\nA draft reply is ready in the inbox log."
+  },
+  {
+    "text": "🚨 other · high → support\nFrom: Aisha Rahman <aisha.rahman@homesmagazine.example>: Press: sustainable furniture feature - deadline tomorrow noon\nA journalist writing a sustainable furniture feature for Homes Monthly asks three questions about where Harbour & Pine's oak comes from.\nWhy urgent: Press enquiry with a deadline tomorrow at noon.\nA draft reply is ready in the inbox log."
+  }
+]
